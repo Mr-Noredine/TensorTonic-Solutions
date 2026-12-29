@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Backpropagate Through a Scalar Neuron](https://www.tensortonic.com/problems/autograd-l04-neuron-backward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate one tanh neuron and manually propagate an upstream gradient to its inputs, weights, and bias. |
 | [Evaluate a Scalar Neuron](https://www.tensortonic.com/problems/autograd-l04-neuron-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate a scalar PyTorch tanh neuron from aligned inputs, weights, and bias using promoted floating-point types. |
 | [Differentiate a Tanh Activation](https://www.tensortonic.com/problems/autograd-l04-tanh-forward-backward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate scalar tanh and manually combine its local derivative with an upstream gradient. |
 | [Evaluate a Dense Layer](https://www.tensortonic.com/problems/autograd-l07-dense-layer-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate a PyTorch layer of independent scalar neurons sharing one input vector, with optional elementwise tanh. |
