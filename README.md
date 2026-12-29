@@ -23,6 +23,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Evaluate a Scalar Neuron](https://www.tensortonic.com/problems/autograd-l04-neuron-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate a scalar PyTorch tanh neuron from aligned inputs, weights, and bias using promoted floating-point types. |
+| [Differentiate a Tanh Activation](https://www.tensortonic.com/problems/autograd-l04-tanh-forward-backward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate scalar tanh and manually combine its local derivative with an upstream gradient. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/mohammedinoredine?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
